@@ -155,6 +155,7 @@ This is a meta-skill — helps you find the right skill for whatever you want to
 | **weekly-meal-planner** | Generate a 7-day meal calendar from chat — dietary prefs, allergies, weekday time budget, pantry-first priority, variety rules, leftover linkage, aisle-grouped shopping list |
 | **renewal-reminder** | Track every expiration & renewal — passport/visa/license/insurance/certs/domain/SSL/warranty/membership. Lead-time-aware renew-by dates, 6-month passport travel rule, tiered reminders |
 | **medical-visit-companion** | End-to-end doctor visit companion — pre-visit briefing pack with symptom timeline & smart questions, live appointment mode, post-visit SOAP notes, lab/imaging decoder, follow-up reminders |
+| **entry-requirements-checker** | Pre-flight check for any trip — visa / ETA / e-visa / passport validity / blank pages / vaccinations / transit traps. Every rule carries its official source + VERIFIED / LIKELY / UNVERIFIED status. Computes apply-by deadlines, flags hard blockers, produces a pre-flight dossier. Unchecked = blocked |
 
 ### 🔧 Utility
 | Skill | When to Use |

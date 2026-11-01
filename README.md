@@ -2,7 +2,7 @@
 
 A curated collection of reusable [Hermes Agent](https://hermes-agent.nousresearch.com) skills, organized by category. Each skill provides a structured workflow that Hermes can follow to complete complex tasks.
 
-**127 skills · 19 categories**
+**128 skills · 19 categories**
 
 ---
 
@@ -23,7 +23,7 @@ hermes-skills-collection/
 ├── devops/            ← CI/CD 与自动化类 (3)
 ├── ai-tools/          ← AI 工具类 (6)
 ├── learning/          ← 学习规划类 (4)
-├── lifestyle/         ← 生活出行类 (22)
+├── lifestyle/         ← 生活出行类 (23)
 ├── utility/           ← 系统工具类 (9)
 ├── finance/           ← 个人财务类 (8)
 ├── security/          ← 安全审计类 (4)
@@ -195,6 +195,7 @@ hermes-skills-collection/
 | **moving-relocator** | Plan any residential move end-to-end from chat — apartment swap, cross-country, or international relocation. Generates 8-week timeline (or compressed 4-week), decluttering plan, room-by-room packing inventory with color labels, mover quote comparison (DIY / pod / hybrid / full-service), 3 day-of checklists (move-out / transit / move-in), 30+ service address-change sweep, utility setup at origin + destination, school / medical / pet transfer packets, hidden-cost audit, and security-deposit-return playbook. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/lifestyle/moving-relocator/SKILL.md) |
 | **receipt-vault** | Digitize every paper and email receipt, warranty card, serial number, and proof-of-purchase — searchable vault, warranty-expiry warnings, tax-deductible auto-tagging, insurance-claim exports (homeowners / auto / travel), move-in / move-out inventory packet, return-window countdown, depreciation-aware valuation. Local-first JSON, OCR pipeline, 18 default categories. Pairs with home-maintenance-tracker, personal-expense-tracker, renewal-reminder, tax-prep-assistant, moving-relocator. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/lifestyle/receipt-vault/SKILL.md) |
 | **purchase-advisor** | Decide whether and what to buy — laptops, phones, appliances, cameras, furniture, e-bikes, TVs, gym memberships, any purchase over ~$200. Compares candidates on total cost of ownership (not sticker price), checks whether today's price is genuinely a good deal against your own price history, detects fake discounts, scores specs by what YOU weight, and returns a BUY / FAIR / WAIT / SKIP verdict with a pasteable decision brief. Local JSON, no account needed. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/lifestyle/purchase-advisor/SKILL.md) |
+| **entry-requirements-checker** | Pre-flight check for any trip — visa / ETA / e-visa / passport validity / blank pages / vaccinations / transit traps. Records each rule with its first-party official source and a VERIFIED / LIKELY / UNVERIFIED status, computes apply-by deadlines, flags hard blockers (passport inside the 6-month window, missing visa, unmet vaccine rule), and produces a pasteable pre-flight dossier. Never guesses a rule — an unchecked destination is treated as blocked. Local JSON, stdlib-only, no upload. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/lifestyle/entry-requirements-checker/SKILL.md) |
 
 ### 🔧 Utility
 
@@ -463,7 +464,12 @@ Then prompt:
 > *Audit my backup coverage — photos, documents, and code, with a test-restore*
 > *Check if my backup is actually restorable, not just present*
 > *生成一份备份审计报告，我要发给老板做数据安全合规*
-> *Set a cron to warn me if any dataset's backup goes stale*
+| *Set a cron to warn me if any dataset's backup goes stale*
+| *12月去泰国玩10天然后转新加坡回国，帮我查一下入境要求，护照2027年4月到期*
+| *我12月25号去印度出差两周，签证来得及办吗？*
+| *明年3月全家去泰国，孩子护照下个月才办好——帮我看看有没有问题*
+| *转机经卡塔尔要不要过境签？帮我查一下*
+| *我的护照只剩5个月有效期了，帮我检查还能去哪些国家*
 
 ## Skills 标准格式
 
