@@ -2,7 +2,7 @@
 
 A curated collection of reusable [Hermes Agent](https://hermes-agent.nousresearch.com) skills, organized by category. Each skill provides a structured workflow that Hermes can follow to complete complex tasks.
 
-**128 skills · 19 categories**
+**129 skills · 19 categories**
 
 ---
 
@@ -93,6 +93,7 @@ hermes-skills-collection/
 | **api-contract-tester** | Validate HTTP APIs against OpenAPI contracts: status/schema/header checks, breaking-change detection, safe CI reports. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/dev-tools/api-contract-tester/SKILL.md) |
 | **codebase-tour-guide** | Take a structured 15-minute tour of any unfamiliar codebase — entry points, module dependency graph, mermaid architecture diagrams, conventions, hotspots, risks, and onboarding playbook. Static read-only analysis, zero execution. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/dev-tools/codebase-tour-guide/SKILL.md) |
 | **pr-description-writer** | Turn any branch / diff into a paste-ready PR description — Conventional-Commits title, Why + alternatives, file-grouped changeset, test plan, breaking-change banner + migration, reviewer checklist, CODEOWNERS-driven reviewer pings, 1-line Slack teaser. Adapts to GitHub / GitLab / Bitbucket / Azure DevOps and respects the repo's PR template. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/dev-tools/pr-description-writer/SKILL.md) |
+| **issue-triage-writer** | Turn a messy bug report into a correctly-prioritized, well-formed issue — S0–S3 severity scoring with SLA, duplicate detection against the backlog, auto labels, Conventional-style title, assembled body (Expected / Actual / Steps / Environment), targeted "need more info" comment for vague reports, and a body linter that blocks weak language, unnumbered repro steps, and leaked credentials. English + Chinese. | [install](https://raw.githubusercontent.com/yimgao/hermes-skills-collection/main/dev-tools/issue-triage-writer/SKILL.md) |
 
 ### ⚙️ DevOps
 
@@ -406,8 +407,15 @@ Then prompt:
 |> *Write the PR description for `feat/stripe-retries` against `main`*
 |> *I just rebased 6 commits into 1 — generate the PR body from the squashed diff*
 |> *We have a `.github/pull_request_template.md` — fill it out from my branch*
-|> *Draft the GitLab MR for `fix/login-redirect-loop`, mixed CN/EN*
-|> *Is this PR breaking? Auto-detect and draft the migration section*
+> *Draft the GitLab MR for `fix/login-redirect-loop`, mixed CN/EN*
+> *Is this PR breaking? Auto-detect and draft the migration section*
+> *Help me write a bug report for this — the export button crashes the app*
+|| *Triage these 40 open issues — severity, labels, and which are duplicates|
+|| *Is this a duplicate of #101? What's the severity?|
+|| *Write a needs-more-info comment for this vague report|
+|| *Lint my issue body before I submit it|
+|| *帮我把这条用户投诉整理成一份规范的 issue|
+|| *帮我给这批 issue 排个优先级，标出哪些是同一个 bug|
 |> *I've been paying Comcast $189/mo for 3 years — Spectrum quoted me $79 for the same service, can I actually get Comcast to match?*
 |> *My car insurance renewal jumped 22% — help me push back with a competitor quote*
 |> *I got a $4,200 ER bill with duplicate charges — walk me through the audit*
